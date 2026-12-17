@@ -1,0 +1,35 @@
+{
+  "name": "XomBrew Coffee",
+  "dataColors": [
+    "#2C4A52",
+    "#C87A3B",
+    "#4A7C88",
+    "#E0A46B",
+    "#1E3A42",
+    "#8C5225",
+    "#64748B",
+    "#94A3B8"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1E293B",
+  "tableAccent": "#C87A3B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ]
+      }
+    }
+  }
+}
